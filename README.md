@@ -1,80 +1,135 @@
-# Streaming AI Chat
+# ResolveDesk
 
-A minimal production-like AI chat app built with React, Express, and SSE.
+A production-style portfolio project that demonstrates modern full-stack software engineering practices rather than simply implementing features.
 
-## Why this project exists
+## Overview
 
-This project is designed as a learning-focused showcase for:
+ResolveDesk is a full-stack SaaS application designed to simulate how a small software company manages customer support tickets.
 
-- real-time streaming
-- frontend state management
-- backend request handling
-- provider abstraction
-- error handling and debugging
-- interview preparation
+Rather than being a simple CRUD demo, the project focuses on production engineering practices including clean architecture, authentication, CI/CD, containerisation and cloud deployment.
 
-## Features
+AI is integrated as a productivity feature to assist support teams with ticket summarisation, categorisation and response generation instead of being the core product itself.
 
-- Streaming assistant responses via SSE
-- Incremental UI updates
-- Stop / abort generation
-- Mock provider by default
-- Optional real provider mode
-- Basic validation and error handling
+This project is built as a portfolio project to demonstrate practical software engineering skills commonly required for modern Full Stack, .NET and AI Software Engineer roles.
 
-## Architecture
+---
 
-- Frontend: React
-- Backend: Express
-- Streaming: SSE
-- Provider layer: mock / real
-- Shared contract: frontend and backend types
+## Goals
 
-## Repo structure
+- Build a production-style SaaS application
+- Demonstrate professional .NET backend development
+- Apply modern React frontend architecture
+- Follow real-world engineering workflows
+- Showcase cloud-ready deployment practices
+- Integrate AI where it creates genuine business value
 
-- `frontend/`: React UI
-- `backend/`: Express API and SSE streaming
-- `shared/`: shared types and contracts
-- `docs/`: project state, dev log, architecture decisions, interview notes
+---
 
-## Documentation
+## Tech Stack
 
-- [Project State](docs/project-state.md)
-- [Development Log](docs/dev-log.md)
-- [Architecture Decisions](docs/decisions.md)
-- [Interview Notes](docs/interview-notes.md)
+### Frontend
 
-## Getting started
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- TanStack Query
+- React Hook Form
 
-1. Install dependencies
-2. Set up environment variables
-3. Run backend
-4. Run frontend
+### Backend
 
-## Design decisions
+- ASP.NET Core Web API
+- C#
+- Entity Framework Core
+- PostgreSQL
 
-- Why SSE instead of WebSocket
-- Why mock provider first
-- Why provider abstraction matters
-- Why persistence is not in the MVP
+### Authentication
 
-## Next improvements
+- JWT Authentication
+- Role-Based Authorization
 
-- Conversation persistence
-- Request tracing
-- Basic metrics
-- Tests
-- Deployment setup
+### AI
 
-## Interview summary
+- OpenAI API
+- Streaming responses (planned)
 
-This project is meant to show how I think about:
+### Testing
 
-- system boundaries
-- streaming UX
-- maintainable backend design
-- tradeoffs
-- practical debugging
+- xUnit
+- Frontend testing (planned)
+
+### DevOps
+
+- Docker
+- Docker Compose
+- GitHub Actions
+- Swagger / OpenAPI
+
+### Deployment (Planned)
+
+- Vercel
+- Azure
+- PostgreSQL Cloud Database
+
+---
+
+## Planned Features
+
+- User Authentication
+- Role-Based Access Control
+- Ticket Management
+- Ticket Assignment
+- Comments & Activity Timeline
+- Dashboard & Analytics
+- Search & Filtering
+- AI Ticket Summary
+- AI Suggested Responses
+- AI Ticket Categorisation
+
+---
+
+## Engineering Focus
+
+This project emphasises:
+
+- Clean Architecture
+- RESTful API Design
+- Dependency Injection
+- Database Design
+- Secure Authentication
+- API Documentation
+- Error Handling
+- Logging
+- Containerisation
+- CI/CD
+- Cloud Deployment
+- Maintainable Code
+
+---
+
+## Roadmap
+
+- [ ] Project Planning
+- [ ] Backend Foundation
+- [ ] Authentication
+- [ ] Frontend Dashboard
+- [ ] Ticket Management
+- [ ] AI Integration
+- [ ] Testing
+- [ ] Docker
+- [ ] GitHub Actions
+- [ ] Cloud Deployment
+- [ ] Documentation
+
+---
+
+## Project Status
+
+🚧 Currently under active development.
+
+The project is being built incrementally using a production-oriented Git workflow with feature branches, pull requests, continuous integration and iterative releases.
+
+---
 
 ## License
 
